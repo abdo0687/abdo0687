@@ -36,6 +36,16 @@ My focus: product direction, industrial engineering use cases, experiment design
 
 *Private development project; prototype and evaluation work.*
 
+### Company ERP — Enterprise resource planning
+
+**Business operations · ERP implementation · Financial & operational workflows**
+
+An integrated ERP initiative designed for trading companies, bringing accounting, inventory, procurement, sales, invoicing and financial reporting into a unified business management system.
+
+My focus: business process design, ERP configuration, workflow integration and operational requirements, with attention to Saudi electronic invoicing requirements.
+
+*Private project under active development and configuration.*
+
 ### Predictive Café Assistant — WhatsApp-first business intelligence
 
 **Team hackathon project · Demand forecasting · Inventory & procurement**
@@ -82,7 +92,7 @@ My focus: team leadership, merchant interviews, product strategy, business requi
 
 - McKinsey Forward — Certificate of Completion
 - Google Project Management Professional Certificate
-- CorePro — Project Management Training (120 hours)
+- CorePro — Product Management Training (120 hours)
 
 ## How I work
 
